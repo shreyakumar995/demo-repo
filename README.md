@@ -2,3 +2,5 @@
 visulization of demo
 
 hiii!!
+
+open index.html
